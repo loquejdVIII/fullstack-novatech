@@ -1,20 +1,19 @@
-import Navbar from './components/layout/Navbar'
+import MainLayout from './components/layout/MainLayout'
 import Hero from './components/sections/Hero'
 import Services from './components/sections/Services'
 import About from './components/sections/About'
+import Support from './components/sections/Support'
 import Contact from './components/sections/Contact'
-import Footer from './components/layout/Footer'
 
 function App() {
   return (
-    <>
-      <Navbar />
+    <MainLayout>
       <Hero />
       <Services />
       <About />
+      <Support />
       <Contact />
-      <Footer />
-    </>
+    </MainLayout>
   )
 }
 
